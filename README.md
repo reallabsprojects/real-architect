@@ -2,6 +2,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 
+
 [![Download](https://img.shields.io/badge/Download-RealArchitect_Beta_1-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
 
 [English](README.md) | [فارسی](README.fa.md)
