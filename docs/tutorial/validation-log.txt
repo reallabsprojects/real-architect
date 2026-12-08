@@ -1,0 +1,33 @@
+$ python architect.py skill skills/real-architect/SKILL.md
+PASS: local frontmatter/layout check (not full YAML validation)
+$ python architect.py tokens skills/real-architect/assets/templates/tokens.json
+PASS: 10 tokens
+$ python architect.py dna skills/real-architect/assets/templates/brand-dna.json
+PASS: DNA structure
+$ python architect.py contrast skills/real-architect/assets/templates/tokens.json skills/real-architect/assets/templates/contrast-pairs.json
+PASS: color.text / color.surface: 18.45:1 (min 4.5)
+PASS: color.muted / color.card: 12.70:1 (min 4.5)
+PASS: color.on-primary / color.primary: 5.52:1 (min 4.5)
+test_alias (test_architect.TestArchitect.test_alias) ... ok
+test_compare (test_architect.TestArchitect.test_compare) ... ok
+test_contrast (test_architect.TestArchitect.test_contrast) ... ok
+test_contrast_fail (test_architect.TestArchitect.test_contrast_fail) ... ok
+test_css (test_architect.TestArchitect.test_css) ... ok
+test_css_no_overwrite (test_architect.TestArchitect.test_css_no_overwrite) ... FAIL: [Errno 17] File exists: '/tmp/tmpxg55zsz3/x.css'
+ok
+test_cycle (test_architect.TestArchitect.test_cycle) ... ok
+test_dna (test_architect.TestArchitect.test_dna) ... ok
+test_duplicate_json (test_architect.TestArchitect.test_duplicate_json) ... ok
+test_icons (test_architect.TestArchitect.test_icons) ... ok
+test_invalid_color (test_architect.TestArchitect.test_invalid_color) ... ok
+test_missing_alias (test_architect.TestArchitect.test_missing_alias) ... ok
+test_skill (test_architect.TestArchitect.test_skill) ... ok
+test_svg_reject_script (test_architect.TestArchitect.test_svg_reject_script) ... ok
+test_tokens (test_architect.TestArchitect.test_tokens) ... ok
+test_type_mismatch (test_architect.TestArchitect.test_type_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.007s
+
+OK
+PASS: local frontmatter/layout check (not full YAML validation)

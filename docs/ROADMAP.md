@@ -1,0 +1,2 @@
+# Roadmap
+Current: 0.1.0-beta.1 candidate, modular workflow and local toolkit. Before public beta: confirm name/rights, run host smoke tests, review public claims. Next: 0.2 cross-agent eval and issue-driven improvements; 0.3 expanded token alias/theme support and design imports; 0.4 additional platform examples and real user accessibility studies; 1.0 only after repeatable acceptance gates and documented limitations. No promised dates or unimplemented feature claims.

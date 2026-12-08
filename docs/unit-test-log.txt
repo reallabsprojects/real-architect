@@ -1,0 +1,23 @@
+test_alias (test_architect.TestArchitect.test_alias) ... ok
+test_compare (test_architect.TestArchitect.test_compare) ... ok
+test_contrast (test_architect.TestArchitect.test_contrast) ... ok
+test_contrast_fail (test_architect.TestArchitect.test_contrast_fail) ... ok
+test_css (test_architect.TestArchitect.test_css) ... ok
+test_css_no_overwrite (test_architect.TestArchitect.test_css_no_overwrite) ... FAIL: [Errno 17] File exists: '/tmp/tmptuje2w0f/x.css'
+ok
+test_cycle (test_architect.TestArchitect.test_cycle) ... ok
+test_dna (test_architect.TestArchitect.test_dna) ... ok
+test_duplicate_json (test_architect.TestArchitect.test_duplicate_json) ... ok
+test_icons (test_architect.TestArchitect.test_icons) ... ok
+test_invalid_color (test_architect.TestArchitect.test_invalid_color) ... ok
+test_missing_alias (test_architect.TestArchitect.test_missing_alias) ... ok
+test_skill (test_architect.TestArchitect.test_skill) ... ok
+test_svg_reject_script (test_architect.TestArchitect.test_svg_reject_script) ... ok
+test_tokens (test_architect.TestArchitect.test_tokens) ... ok
+test_type_mismatch (test_architect.TestArchitect.test_type_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.009s
+
+OK
+PASS: local frontmatter/layout check (not full YAML validation)
