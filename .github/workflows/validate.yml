@@ -1,0 +1,21 @@
+name: Validate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python skills/real-architect/scripts/architect.py tokens skills/real-architect/assets/templates/tokens.json
+      - run: python skills/real-architect/scripts/architect.py contrast skills/real-architect/assets/templates/tokens.json skills/real-architect/assets/templates/contrast-pairs.json
+      - run: python skills/real-architect/scripts/architect.py icons examples/fieldnote/icons
+      - run: python skills/real-architect/scripts/architect.py skill skills/real-architect/SKILL.md
+      - run: python skills/real-architect/scripts/architect.py dna skills/real-architect/assets/templates/brand-dna.json
