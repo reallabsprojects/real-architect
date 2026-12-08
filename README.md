@@ -1,12 +1,3 @@
-[![Version](https://img.shields.io/badge/Version-Beta_1-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
-
-
-[![Download](https://img.shields.io/badge/Download-RealArchitect_Beta_1-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
-
-[English](README.md) | [فارسی](README.fa.md)
-
 # RealArchitect Beta 1 · Product & Brand Architect
 
 ## Learn RealArchitect
@@ -19,6 +10,16 @@
 > **RealArchitect Beta 1** (`v0.1.0-beta.1`) — Graphite Nexus public-beta candidate. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
+
+[![Version](https://img.shields.io/badge/Version-Beta_1-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
+
+
+[![Download](https://img.shields.io/badge/Download-RealArchitect_Beta_1-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
+
+[English](README.md) | [فارسی](README.fa.md)
+
 
 ## What you get
 One portable skill with seven focused reference modules, Brand DNA / decision logging, token templates, a Python CLI for a restricted token/SVG subset, contrast checks, an offline interactive demo, and evaluation cases. The skill instructs an AI agent; it is not a standalone AI model, hosted SaaS, or automatic Figma plugin.
