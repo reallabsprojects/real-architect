@@ -1,0 +1,12 @@
+:root {
+  --color-card: #1f232b;
+  --color-focus: #4f82ff;
+  --color-muted: #e4e7ec;
+  --color-on-primary: #0b0d12;
+  --color-primary: #4f82ff;
+  --color-surface: #0b0d12;
+  --color-text: #f8f9fb;
+  --font-body: system-ui, sans-serif;
+  --radius-card: 8px;
+  --space-base: 8px;
+}

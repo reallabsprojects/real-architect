@@ -1,0 +1,17 @@
+[
+  {
+    "foreground": "color.text",
+    "background": "color.surface",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "color.muted",
+    "background": "color.card",
+    "minimum": 4.5
+  },
+  {
+    "foreground": "color.on-primary",
+    "background": "color.primary",
+    "minimum": 4.5
+  }
+]

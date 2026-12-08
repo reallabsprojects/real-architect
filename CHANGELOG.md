@@ -1,0 +1,23 @@
+# Changelog
+
+## RealArchitect Beta 1 — public release candidate (`v0.1.0-beta.1`)
+- Public-facing version reset before first publication; includes all changes from internal Beta.3.
+- No functionality rolled back. Updated release instructions and rebuilt standalone skill archive.
+
+## Unpublished internal development history
+The versions below were internal candidates, not public GitHub release tags.
+### Internal 0.1.0-beta.3 — Graphite Nexus 1.1
+- Replace defective detached central fold with the approved continuous mark.
+- Rebuild all branded covers, logo variants, and launch assets.
+- Preserve the palette and skill behavior.
+
+### Internal 0.1.0-beta.2 — Graphite Nexus
+- Apply approved Graphite Nexus identity, update tokens and demo theme.
+- Add reusable logo variants, guidelines and launch assets.
+- No agent workflow feature changes.
+
+### Internal 0.1.0-beta.1 — candidate
+- Introduce modular Agent Skill, product and brand workflows, RTL/accessibility guidance.
+- Add restricted token/CSS/contrast and brand/ SVG validation CLI.
+- Add offline bilingual task demo, evaluation prompts, launch kit and CI workflow.
+- Cross-agent and real user evaluation remain pending.

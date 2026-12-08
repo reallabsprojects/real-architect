@@ -1,0 +1,2 @@
+# Security
+Do not include secrets or sensitive user data in examples, prompts, logs or issues. The skill has no network access of its own. Run scripts only after inspection, on trusted local artifacts; SVG validation is restricted, not a sanitizer. Report potential vulnerabilities privately through repository security advisories if enabled; otherwise request a private contact without disclosing details publicly. No SLA is promised for beta.

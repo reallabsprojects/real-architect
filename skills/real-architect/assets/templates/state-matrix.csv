@@ -1,0 +1,2 @@
+screen,actor,trigger,state,feedback,recovery,acceptance_test
+Home,user,first visit,empty,Explain next action,Create item,Keyboard can reach create action

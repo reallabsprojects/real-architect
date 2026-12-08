@@ -1,0 +1,67 @@
+[
+  {
+    "file": "add.svg",
+    "label": "add",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "archive.svg",
+    "label": "archive",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "check.svg",
+    "label": "check",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "delete.svg",
+    "label": "delete",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "edit.svg",
+    "label": "edit",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "filter.svg",
+    "label": "filter",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "globe.svg",
+    "label": "globe",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "language.svg",
+    "label": "language",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "moon.svg",
+    "label": "moon",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "search.svg",
+    "label": "search",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "settings.svg",
+    "label": "settings",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "task.svg",
+    "label": "task",
+    "rtl": "unchanged"
+  },
+  {
+    "file": "trash.svg",
+    "label": "trash",
+    "rtl": "unchanged"
+  }
+]

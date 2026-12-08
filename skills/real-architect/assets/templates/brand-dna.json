@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "name": "RealArchitect",
+  "version": "0.1.0-beta.1",
+  "status": "candidate",
+  "locked": {
+    "symbol": "continuous folded architectural A; no central diamond or detached overlap",
+    "primary": "#4F82FF",
+    "background": "#0B0D12"
+  },
+  "personality": [
+    "precise",
+    "constructive",
+    "clear"
+  ],
+  "promise": "Turn ideas into coherent systems.",
+  "tone": {
+    "do": "Explain decisions.",
+    "avoid": "Guarantee success."
+  },
+  "decision_log": [
+    {
+      "decision": "Graphite Nexus approved as RealArchitect visual direction; vector implementation and legal clearance remain distinct.",
+      "date": "2026-12-08"
+    },
+    {
+      "decision": "Approved corrected continuous-fold mark; approved raster used on color artwork, separately traced SVG master; Graphite Nexus palette unchanged.",
+      "date": "2026-12-08"
+    }
+  ]
+}

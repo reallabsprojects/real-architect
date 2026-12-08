@@ -1,0 +1,23 @@
+{
+  "identity": "Graphite Nexus",
+  "version": "1.1",
+  "colors": {
+    "Graphite": "#0B0D12",
+    "Slate": "#1F232B",
+    "Ash": "#3A404A",
+    "Cloud": "#E4E7EC",
+    "Ivory": "#F8F9FB",
+    "Nexus Blue": "#4F82FF"
+  },
+  "roles": {
+    "canvas": "#0B0D12",
+    "surface": "#1F232B",
+    "border": "#3A404A",
+    "secondaryText": "#E4E7EC",
+    "text": "#F8F9FB",
+    "accent": "#4F82FF",
+    "onAccent": "#0B0D12",
+    "lightAccent": "#2857C8"
+  },
+  "mark_revision": "continuous-fold"
+}

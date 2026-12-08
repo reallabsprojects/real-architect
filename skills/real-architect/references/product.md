@@ -1,0 +1,5 @@
+# Product intelligence
+Start with a one-sentence user job: When [context], I need [action], so I can [outcome]. Define primary/secondary users, alternatives, constraints, non-goals, and success metrics with baseline and target separated. If browsing is available, source competitor facts and dates; compare actual workflows, not aesthetic impressions. Mark missing research as hypotheses. Avoid invented personas presented as interviews.
+
+## Scope
+Use a table with capability, user job, frequency/severity, effort (S/M/L), dependency, risk, phase, acceptance test. Must-have MVP = complete core loop + privacy, reliability, accessibility, and recovery; defer nonessential AI, gamification and social features. Phase 2 addresses proven bottlenecks; phase 3 only follows evidence. Define metrics such as completion rate, time-to-task and error rate without invented baselines. Include data lifecycle, retention, export/deletion and permission boundaries. Output product brief plus risk register. For regulated or high-stakes products, identify required expert review; don't invent compliance.

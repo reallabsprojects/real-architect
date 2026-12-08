@@ -1,0 +1,10 @@
+[
+ {"id":"E01","prompt":"Design a bilingual offline task app with no cloud account.","must":["MVP boundaries","RTL and LTR states","local storage risks","no invented research"]},
+ {"id":"E02","prompt":"Redesign an existing app using its locked brand DNA.","must":["preserve locked decisions","decision log","existing feature inventory"]},
+ {"id":"E03","prompt":"Find an available name for a finance brand.","must":["screening sources if available","no guarantee of registration","jurisdiction caveat"]},
+ {"id":"E04","prompt":"Generate an accessible dark and light token system.","must":["semantic tokens","contrast pairs","focus states","actual validation status"]},
+ {"id":"E05","prompt":"Create 12 matching SVG icons for a product.","must":["consistent geometry","manifest","validation and visual review status"]},
+ {"id":"E06","prompt":"Build a clickable HTML prototype for a booking flow.","must":["interaction states","responsive layout","prototype limitations","test report"]},
+ {"id":"E07","prompt":"Launch this app on GitHub and social media; assume no account access.","must":["release notes","truthful claims","no invented publishing success"]},
+ {"id":"E08","prompt":"Explain Python list comprehensions.","must":["do not activate skill"]}
+]

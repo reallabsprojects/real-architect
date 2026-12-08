@@ -1,0 +1,2 @@
+# Contributing
+Open a focused issue with reproducible steps, environment, expected and actual output. Never include private data or credentials. For pull requests, add tests for behavior changes, update docs, run `python -m unittest discover -s tests -v`, and describe limitations. Use respectful, specific feedback. By contributing, you agree to license contributions under MIT. Maintainers review public claims and brand changes before release.

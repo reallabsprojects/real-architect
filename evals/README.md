@@ -1,0 +1,2 @@
+# Host evaluation protocol
+Run each prompt with and without the skill, using the same model/version, tool permissions and fresh context. Record date, host, skill commit, outputs and tool logs. For every listed criterion assign 0 (missing), 1 (partial), or 2 (complete with evidence); report per-case score and failure examples. Have a human reviewer blind-score outputs if possible. No cross-host runs are included in this release. Cases are evaluation inputs, not evidence of performance. E08 is a negative activation control.
