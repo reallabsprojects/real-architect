@@ -14,7 +14,10 @@ def load(p):
         return d
     return json.loads(Path(p).read_text(encoding='utf-8'), object_pairs_hook=pairs, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
 
-def number(x): return type(x) in (int,float) and math.isfinite(x)
+def number(x):
+    if type(x) not in (int,float): return False
+    try: return math.isfinite(x)
+    except OverflowError: return False
 
 def tokens(doc):
     require(isinstance(doc,dict),'token root must be object'); flat={}
@@ -57,12 +60,21 @@ def luminance(v):
 
 def contrast(t,pairs):
     require(isinstance(pairs,list) and pairs,'contrast pairs required'); result=[]
-    for p in pairs:
-        a,b=p['foreground'],p['background']; m=p['minimum']; require(number(m) and 1<=m<=21,'invalid minimum')
-        require(a in t and b in t and t[a][0]==t[b][0]=='color','contrast pair must reference colors')
+    for i,p in enumerate(pairs,1):
+        prefix=f'contrast pair #{i}'
+        require(isinstance(p,dict),f'{prefix}: expected an object')
+        a,b=p.get('foreground'),p.get('background'); m=p.get('minimum')
+        require(isinstance(a,str) and isinstance(b,str) and bool(a) and bool(b),f'{prefix}: foreground and background must be token names')
+        require(type(m) in (int,float) and 1<=m<=21,f'{prefix}: minimum must be a number from 1 to 21')
+        require(a in t and b in t and t[a][0]==t[b][0]=='color',f'{prefix}: {a!r} and {b!r} must reference color tokens')
         x,y=sorted((luminance(t[a][1]),luminance(t[b][1]))); ratio=(y+.05)/(x+.05)
         result.append((a,b,ratio,m,ratio>=m))
     return result
+
+def contrast_line(a,b,ratio,minimum,ok):
+    shown=f'{ratio:.2f}'
+    if (float(shown)>=minimum)!=ok: shown=repr(ratio)
+    return f'{"PASS" if ok else "FAIL"}: {a} / {b}: {shown}:1 (min {minimum})'
 
 def css(t):
     out=[':root {']; names=set()
@@ -71,7 +83,12 @@ def css(t):
         if typ=='color':
             r,g,b=[round(x*255) for x in v['components']]; a=v.get('alpha',1); val=f'rgba({r}, {g}, {b}, {a})' if a!=1 else f'#{r:02x}{g:02x}{b:02x}'
         elif typ=='dimension': val=f"{v['value']}{v['unit']}"
-        elif typ=='fontFamily': val=', '.join(f'"{s}"' if ' ' in s else s for s in ([v] if isinstance(v,str) else v))
+        elif typ=='fontFamily':
+            families=[v] if isinstance(v,str) else v
+            generic={'serif','sans-serif','monospace','cursive','fantasy','system-ui',
+                     'ui-serif','ui-sans-serif','ui-monospace','ui-rounded','math',
+                     'emoji','fangsong'}
+            val=', '.join(s if s.lower() in generic else f'"{s}"' for s in families)
         else: val=str(v)
         out.append(f'  --{name}: {val};')
     return '\n'.join(out+['}'])+'\n'
@@ -104,7 +121,7 @@ def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__); sub=p.add_subparsers(dest='command',required=True)
     for name in ('tokens','icons','dna','skill'):
         q=sub.add_parser(name); q.add_argument('path',type=Path)
-    q=sub.add_parser('contrast'); q.add_argument('path',type=Path); q.add_argument('pairs',type=Path)
+    q=sub.add_parser('contrast'); q.add_argument('path',type=Path); q.add_argument('pairs',type=Path); q.add_argument('--json',action='store_true',help='emit contrast results as structured JSON')
     q=sub.add_parser('css'); q.add_argument('path',type=Path); q.add_argument('output',type=Path)
     q=sub.add_parser('compare'); q.add_argument('old',type=Path); q.add_argument('new',type=Path)
     a=p.parse_args(argv)
@@ -112,7 +129,13 @@ def main(argv=None):
         if a.command=='tokens': print(f'PASS: {len(tokens(load(a.path)))} tokens')
         elif a.command=='contrast':
             rs=contrast(tokens(load(a.path)),load(a.pairs))
-            for x,y,r,m,ok in rs: print(f'{"PASS" if ok else "FAIL"}: {x} / {y}: {r:.2f}:1 (min {m})')
+            if a.json:
+                rows=[dict(foreground=f, background=b, ratio=r, minimum=m, passed=ok)
+                      for f,b,r,m,ok in rs]
+                print(json.dumps({'schema_version':1,'passed':all(r[-1] for r in rs),
+                                  'pairs':rows},allow_nan=False))
+            else:
+                for row in rs: print(contrast_line(*row))
             return int(not all(r[-1] for r in rs))
         elif a.command=='css':
             content=css(tokens(load(a.path)))
@@ -128,8 +151,8 @@ def main(argv=None):
         elif a.command=='skill':
             s=a.path.read_text(encoding='utf-8'); m=re.match(r'\A---\n(.*?)\n---\n',s,re.S); require(m,'missing YAML delimiters')
             n=re.search(r'^name: ([a-z0-9]+(?:-[a-z0-9]+)*)$',m[1],re.M); d=re.search(r'^description: (.+)$',m[1],re.M)
-            require(n and len(n[1])<=64 and n[1]==a.path.parent.name,'invalid name'); require(d and 1<=len(d[1])<=1024,'invalid description')
+            require(n and len(n[1])<=64 and n[1]==a.path.absolute().parent.name,'invalid name'); require(d and 1<=len(d[1])<=1024,'invalid description')
             require(len(s.splitlines())<=500,'skill exceeds local line budget'); print('PASS: local frontmatter/layout check (not full YAML validation)')
         return 0
-    except (ValueError,TypeError,KeyError,OSError,ET.ParseError,AttributeError) as e: print(f'FAIL: {e}',file=sys.stderr); return 1
+    except (ValueError,TypeError,KeyError,OSError,ET.ParseError,AttributeError,RecursionError) as e: print(f'FAIL: {e}',file=sys.stderr); return 1
 if __name__=='__main__': sys.exit(main())

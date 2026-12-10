@@ -1,5 +1,10 @@
 # Changelog
 
+## RealArchitect 0.1.0-beta.4
+- Add versioned contrast JSON for CI and automated handoff checks.
+- Quote concrete font families in generated CSS and preserve generic fallbacks.
+- Give readable validation errors for out-of-range numeric values.
+
 ## RealArchitect Beta 1 — public release candidate (`v0.1.0-beta.1`)
 - Public-facing version reset before first publication; includes all changes from internal Beta.3.
 - No functionality rolled back. Updated release instructions and rebuilt standalone skill archive.

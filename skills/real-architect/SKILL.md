@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with text-capable agents; Python 3.10+ and local file access are optional for validation and generation. Browsing and design integrations are optional.
 metadata:
   author: Real Labs
-  version: "0.1.0-beta.1"
+  version: "0.1.0-beta.4"
 ---
 # RealArchitect
 Turn a product idea into a coherent, inspectable set of product and design decisions. This is a workflow skill, not an autonomous design service.
@@ -31,7 +31,7 @@ Use the templates in `assets/templates/` when relevant. For complete projects, p
 When revising an existing project, compare proposed output to approved DNA: symbol geometry, semantic colors, typography, tone, accessibility and prohibited treatments. Preserve locked decisions unless user explicitly changes them. Record changes in the decision log with reason and approval status. Never call a heuristic score proof of design effectiveness.
 
 ## Verification
-If Python and files are available, run `python scripts/architect.py --help` from the skill folder. Validate supported token subset, SVG icons, brand DNA, and contrast with the supplied CLI. Report actual output and limitations. If unavailable, use manual checks and label them as such. Test user-facing interactions with real browser or app tools when available; distinguish static, automated, manual and not-run tests. Never call a prototype production-ready, guarantee name availability, claim trademark clearance or publish anything without actual successful tool evidence.
+If Python and files are available, run `python scripts/architect.py --help` from the skill folder. Validate supported token subset, SVG icons, brand DNA, and contrast with the supplied CLI. For a structured contrast report, pass `--json` to the contrast command; a valid report exits 1 if any pair fails. Report actual output and limitations. If unavailable, use manual checks and label them as such. Test user-facing interactions with real browser or app tools when available; distinguish static, automated, manual and not-run tests. Never call a prototype production-ready, guarantee name availability, claim trademark clearance or publish anything without actual successful tool evidence.
 
 ## Finish
 Summarize deliverables, decisions, risks, checks and next steps. Separate implemented, proposed, blocked, and not tested. If creating public materials, scrub private data, check licenses, and use only verified claims. Do not execute public releases, purchases, or account actions unless authorized and the appropriate tools are available.
