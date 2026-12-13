@@ -1,5 +1,10 @@
 # Changelog
 
+## RealArchitect 0.3.0 — Systems (pre-release)
+- Add offline HTML brand-book generation and default Persian RTL wording.
+- Check directional CSS/HTML patterns and validate the icon-to-file manifest.
+- Refresh the EN/FA website and parent Real Labs 34B–07 mark with creator credit. The RealArchitect mark remains unchanged.
+
 ## RealArchitect 0.2.0 — Foundation (pre-release)
 
 - Scaffold a new project with `init`: workload modes, RTL/LTR defaults, neutral brief, Brand DNA, state matrix, and light/dark tokens.

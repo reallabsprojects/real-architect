@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with text-capable agents; Python 3.10+ and local file access are optional for validation and generation. Browsing and design integrations are optional.
 metadata:
   author: Real Labs
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 # RealArchitect
 Turn a product idea into a coherent, inspectable set of product and design decisions. This is a workflow skill, not an autonomous design service.
@@ -28,6 +28,12 @@ Turn a product idea into a coherent, inspectable set of product and design decis
 Pick one working mode: quick (small artifact), full (end-to-end), audit (evidence and gaps), redesign (preserve approved decisions), or launch (release package). To scaffold a new project, run `python scripts/architect.py init <new-folder> --name "Project" --lang fa --mode full`. English uses LTR; Persian and Arabic use RTL.
 Run `python scripts/architect.py doctor <project-folder> --strict` to flag missing required artifacts and unfinished placeholders. This is a completeness check, not a release certification.
 For Persian typography and bidirectional layout details, read [Persian and RTL](references/persian.md). The package includes light/dark tokens, an icon manifest, and the fictional Sabz Market project.
+
+## Systems
+Generate a self-contained HTML brand book with `python scripts/architect.py brandbook DNA.json TOKENS.json OUTPUT.html --lang fa`. Use `rtl-lint` as a heuristic for CSS/HTML directionality and `manifest` to validate the icon inventory against a folder. Check final pages in a browser; passing the linter is not proof of RTL usability. See [accessibility](references/accessibility.md), [components](references/components.md) and [content voice](references/content-voice.md).
+
+## About
+Designed by Amir Mirbagheri (امیر میرباقری), a Real Labs project. The parent-brand mark is at `assets/realarchitect-brand/real-labs-34b-07.png`; it does not replace the RealArchitect mark.
 
 ## Artifact contract
 Use the templates in `assets/templates/` when relevant. For complete projects, produce a product brief, brand DNA and decision log, UX flows/state matrix, semantic design tokens, icon manifest, prototype or implementation specification, and QA report. A launch package also includes release notes and channel-specific copy. For a narrow request, return only the requested artifacts and their dependencies. Each artifact must state its scope, status, assumptions, and evidence. Use the user's language for narrative; stable machine identifiers in English. Provide real files when the host can create them; otherwise provide clearly labeled content, not fake download links.

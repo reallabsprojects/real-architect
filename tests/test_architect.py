@@ -73,3 +73,52 @@ class TestFoundation(unittest.TestCase):
             self.assertEqual(data['schema_version'],1)
             self.assertTrue(data['passed'])
             self.assertEqual(len(data['pairs']),5)
+
+class TestSystems(unittest.TestCase):
+    CLI = TestFoundation.CLI
+    cli = TestFoundation.cli
+    def test_book_fa_and_en_and_preserve_existing(self):
+        t=T.parent/'foundation'
+        d=self.CLI.parent.parent/'examples/sabz-market/02-brand/brand-dna.json'
+        with tempfile.TemporaryDirectory() as loc:
+            fa=Path(loc)/'fa.html'; en=Path(loc)/'en.html'
+            for lang,path,direction in [('fa',fa,'rtl'),('en',en,'ltr')]:
+                result=self.cli('brandbook',d,t/'tokens.light.json',path,'--lang',lang)
+                self.assertEqual(result.returncode,0,result.stderr)
+                html=path.read_text(encoding='utf-8')
+                self.assertIn(f'<html lang="{lang}" dir="{direction}">',html)
+                self.assertIn('Sabz Market',html)
+            self.assertIn('شخصیت برند',fa.read_text(encoding='utf-8'))
+            before=fa.read_bytes()
+            self.assertEqual(self.cli('brandbook',d,t/'tokens.light.json',fa).returncode,1)
+            self.assertEqual(fa.read_bytes(),before)
+    def test_book_keeps_literal_placeholders_and_escapes_text(self):
+        t=T.parent/'foundation'
+        with tempfile.TemporaryDirectory() as loc:
+            p=Path(loc)/'dna.json'
+            dna=a.load(T/'brand-dna.json'); dna['name']='<Sample> __BODY__'; p.write_text(json.dumps(dna),encoding='utf-8')
+            out=Path(loc)/'book.html'
+            self.assertEqual(self.cli('brandbook',p,t/'tokens.light.json',out).returncode,0)
+            s=out.read_text(encoding='utf-8')
+            self.assertIn('&lt;Sample&gt; __BODY__',s)
+            self.assertNotIn('<Sample>',s)
+    def test_manifest_and_duplicate_file(self):
+        t=T.parent/'foundation'; icons=T.parent/'icons'
+        self.assertIn('8 icons',self.cli('manifest',t/'icon-manifest.json',icons).stdout)
+        with tempfile.TemporaryDirectory() as loc:
+            m=a.load(t/'icon-manifest.json')
+            m['icons'][1]['file']=m['icons'][0]['file']
+            p=Path(loc)/'manifest.json'; p.write_text(json.dumps(m),encoding='utf-8')
+            o=self.cli('manifest',p,icons)
+            self.assertEqual(o.returncode,1)
+            self.assertIn('duplicate icon file',o.stderr)
+    def test_rtl_pattern_ignores_zero_reports_actual_values(self):
+        with tempfile.TemporaryDirectory() as loc:
+            p=Path(loc)/'style.css'
+            p.write_text('a { letter-spacing: 0px; margin-inline-start: 4px; }',encoding='utf-8')
+            self.assertEqual(self.cli('rtl-lint',p).returncode,0)
+            p.write_text('a { letter-spacing: 0.1em; margin-left: 4px; }',encoding='utf-8')
+            o=self.cli('rtl-lint',p)
+            self.assertEqual(o.returncode,1)
+            self.assertIn('2 issues',o.stdout)
+            self.assertEqual(self.cli('rtl-lint',p,'--warn-only').returncode,0)

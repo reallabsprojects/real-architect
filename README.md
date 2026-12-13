@@ -1,4 +1,4 @@
-# RealArchitect Foundation · Product & Brand Architect
+# RealArchitect Systems · Product & Brand Architect
 
 ## Learn RealArchitect
 [English illustrated learning path](docs/tutorial/README.md) · [راهنمای فارسی](docs/tutorial/README.fa.md)
@@ -7,16 +7,16 @@
 
 **From idea to identity. From identity to experience.** An open-source Agent Skill by Real Labs for product strategy, brand design, UX, visual systems, developer handoff and release planning.
 
-> **RealArchitect Foundation** (`v0.2.0`) — Graphite Nexus public pre-release. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
+> **RealArchitect Systems** (`v0.3.0`) — Graphite Nexus public pre-release. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
 
-[![Version](https://img.shields.io/badge/Version-Foundation_0.2.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.2.0)
+[![Version](https://img.shields.io/badge/Version-Systems_0.3.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 
 
-[![Download](https://img.shields.io/badge/Download-RealArchitect_Foundation_0.2.0-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.2.0)
+[![Download](https://img.shields.io/badge/Download-RealArchitect_Systems_0.3.0-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0)
 
 [English](README.md) | [فارسی](README.fa.md)
 
@@ -50,3 +50,8 @@ Sources: [Agent Skills](https://agentskills.io/specification), [DTCG](https://ww
 RealArchitect is a Real Labs project. See [CREDITS.md](CREDITS.md) for attribution and trademark notes.
 
 [Step-by-step publishing guide](docs/PUBLISH.md) · [فارسی](docs/PUBLISH.fa.md)
+
+
+![Real Labs parent brand](brand/real-labs-34b-07.png)
+
+Designed by Amir Mirbagheri · A Real Labs project. Systems adds HTML brand books, RTL pattern checks and icon-manifest validation.
