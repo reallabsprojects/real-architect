@@ -1,4 +1,4 @@
-# RealArchitect Beta 1 · Product & Brand Architect
+# RealArchitect Foundation · Product & Brand Architect
 
 ## Learn RealArchitect
 [English illustrated learning path](docs/tutorial/README.md) · [راهنمای فارسی](docs/tutorial/README.fa.md)
@@ -7,28 +7,29 @@
 
 **From idea to identity. From identity to experience.** An open-source Agent Skill by Real Labs for product strategy, brand design, UX, visual systems, developer handoff and release planning.
 
-> **RealArchitect Beta 1** (`v0.1.0-beta.1`) — Graphite Nexus public-beta candidate. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
+> **RealArchitect Foundation** (`v0.2.0`) — Graphite Nexus public pre-release. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
 
-[![Version](https://img.shields.io/badge/Version-Beta_1-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
+[![Version](https://img.shields.io/badge/Version-Foundation_0.2.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.2.0)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 
 
-[![Download](https://img.shields.io/badge/Download-RealArchitect_Beta_1-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.1.0-beta.1)
+[![Download](https://img.shields.io/badge/Download-RealArchitect_Foundation_0.2.0-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.2.0)
 
 [English](README.md) | [فارسی](README.fa.md)
 
 
 ## What you get
-One portable skill with seven focused reference modules, Brand DNA / decision logging, token templates, a Python CLI for a restricted token/SVG subset, contrast checks, an offline interactive demo, and evaluation cases. The skill instructs an AI agent; it is not a standalone AI model, hosted SaaS, or automatic Figma plugin.
+One portable skill with eight focused reference modules, Brand DNA / decision logging, token templates, a Python CLI for a restricted token/SVG subset, contrast checks, an offline interactive demo, and evaluation cases. The skill instructs an AI agent; it is not a standalone AI model, hosted SaaS, or automatic Figma plugin.
 
 ## Quick start
 Copy `skills/real-architect/` into a supported agent's skill directory (see installation guide). In a text-only assistant, supply SKILL.md and relevant references manually. Try: “Design a bilingual offline-first task manager, define MVP, brand DNA and RTL states; create a prototype and report tests.”
 
 ```sh
-python skills/real-architect/scripts/architect.py --help
+python skills/real-architect/scripts/architect.py init ./example-project --name "Example project" --lang en
+python skills/real-architect/scripts/architect.py doctor ./example-project
 python -m unittest discover -s tests -v
 ```
 

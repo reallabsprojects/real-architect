@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "{{NAME}}",
+  "version": "0.0.1",
+  "status": "candidate",
+  "locked": {
+    "symbol": "REPLACE: describe the approved mark geometry",
+    "primary": "REPLACE: #RRGGBB",
+    "background": "REPLACE: #RRGGBB"
+  },
+  "personality": [
+    "REPLACE",
+    "REPLACE",
+    "REPLACE"
+  ],
+  "promise": "REPLACE: one sentence promise",
+  "tone": {
+    "do": "REPLACE: how the brand speaks",
+    "avoid": "REPLACE: what it never says"
+  },
+  "decision_log": []
+}

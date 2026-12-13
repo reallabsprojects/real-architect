@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "product": "{{NAME}}",
+  "audience": [
+    "REPLACE: primary user group"
+  ],
+  "job": "REPLACE: When [context], I need [action], so I can [outcome].",
+  "evidence": [],
+  "assumptions": [
+    "REPLACE: list assumptions that are not yet verified"
+  ],
+  "non_goals": [],
+  "capabilities": [
+    {
+      "capability": "REPLACE",
+      "user_job": "",
+      "frequency_severity": "",
+      "effort": "S",
+      "dependency": "",
+      "risk": "",
+      "phase": 1,
+      "acceptance_test": ""
+    }
+  ],
+  "risks": [],
+  "metrics": [
+    {
+      "metric": "REPLACE",
+      "baseline": "not measured yet",
+      "target": ""
+    }
+  ]
+}

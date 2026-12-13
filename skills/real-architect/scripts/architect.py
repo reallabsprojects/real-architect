@@ -2,6 +2,7 @@
 """Dependency-free checks for RealArchitect's documented, deliberately restricted formats."""
 import argparse, json, math, re, sys, xml.etree.ElementTree as ET
 from pathlib import Path
+import foundation
 
 def require(ok, message):
     if not ok: raise ValueError(message)
@@ -124,8 +125,10 @@ def main(argv=None):
     q=sub.add_parser('contrast'); q.add_argument('path',type=Path); q.add_argument('pairs',type=Path); q.add_argument('--json',action='store_true',help='emit contrast results as structured JSON')
     q=sub.add_parser('css'); q.add_argument('path',type=Path); q.add_argument('output',type=Path)
     q=sub.add_parser('compare'); q.add_argument('old',type=Path); q.add_argument('new',type=Path)
+    foundation.register(sub)
     a=p.parse_args(argv)
     try:
+        if a.command in foundation.COMMANDS: return foundation.run(a)
         if a.command=='tokens': print(f'PASS: {len(tokens(load(a.path)))} tokens')
         elif a.command=='contrast':
             rs=contrast(tokens(load(a.path)),load(a.pairs))

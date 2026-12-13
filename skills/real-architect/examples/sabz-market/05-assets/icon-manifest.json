@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "grid": "24x24",
+  "stroke": 2,
+  "icons": [
+    {
+      "name": "home",
+      "file": "home.svg",
+      "directional": false,
+      "labels": {
+        "en": "Home",
+        "fa": "خانه"
+      },
+      "usage": "Primary navigation to the start screen"
+    },
+    {
+      "name": "search",
+      "file": "search.svg",
+      "directional": false,
+      "labels": {
+        "en": "Search",
+        "fa": "جستجو"
+      },
+      "usage": "Open search"
+    },
+    {
+      "name": "plus",
+      "file": "plus.svg",
+      "directional": false,
+      "labels": {
+        "en": "Add",
+        "fa": "افزودن"
+      },
+      "usage": "Create or add an item"
+    },
+    {
+      "name": "check",
+      "file": "check.svg",
+      "directional": false,
+      "labels": {
+        "en": "Done",
+        "fa": "انجام شد"
+      },
+      "usage": "Success and completed state"
+    },
+    {
+      "name": "user",
+      "file": "user.svg",
+      "directional": false,
+      "labels": {
+        "en": "Account",
+        "fa": "حساب کاربری"
+      },
+      "usage": "Profile and account"
+    },
+    {
+      "name": "settings",
+      "file": "settings.svg",
+      "directional": false,
+      "labels": {
+        "en": "Settings",
+        "fa": "تنظیمات"
+      },
+      "usage": "Preferences"
+    },
+    {
+      "name": "arrow-forward",
+      "file": "arrow-forward.svg",
+      "directional": true,
+      "rtl_behavior": "mirror",
+      "labels": {
+        "en": "Next",
+        "fa": "بعدی"
+      },
+      "usage": "Move forward in a flow; mirrors in RTL"
+    },
+    {
+      "name": "bell",
+      "file": "bell.svg",
+      "directional": false,
+      "labels": {
+        "en": "Notifications",
+        "fa": "اعلان‌ها"
+      },
+      "usage": "Notification center"
+    }
+  ]
+}

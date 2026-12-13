@@ -1,0 +1,9 @@
+screen,actor,trigger,state,feedback,recovery,acceptance_test
+خانه,Customer,Opens app for the first time,Empty,پیام «هنوز سفارشی ندارید؛ از فروشگاه‌های نزدیک شروع کنید»,Button leads to the nearby store list,Keyboard reaches the find-store button first
+خانه,Customer,Opens app without network,Offline,پیام «اتصال برقرار نیست» با دکمه تلاش دوباره,Retry reloads; cached stores stay visible,Offline banner is announced by a screen reader
+خانه,Customer,Store list is loading,Loading,اسکلت کارت‌ها بدون پرش چیدمان,"Auto-retry once, then show the error state",No layout shift when data arrives
+سبد خرید,Customer,Opens cart with no items,Empty,پیام «سبد شما خالی است»,Link back to the store list,Message and link are keyboard reachable
+سبد خرید,Customer,An item becomes unavailable,Partial,آیتم ناموجود علامت‌گذاری می‌شود,Remove or replace the item; total updates,Total excludes the unavailable item
+پرداخت,Customer,Payment is declined,Error,پیام «پرداخت انجام نشد؛ لطفاً دوباره تلاش کنید»,"Retry, another method, or cash on delivery",Error text is not colour-only; focus moves to the message
+پرداخت,Customer,Payment succeeds,Success,تأیید سفارش با شماره پیگیری,Link to order tracking,Order number is announced and copyable
+پیگیری سفارش,Customer,Courier is delayed,Delayed,زمان جدید تحویل نمایش داده می‌شود,Contact store; cancel allowed before packing,New ETA replaces the old one without reload

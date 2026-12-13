@@ -35,3 +35,41 @@ class TestArchitect(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'x.css'; p.write_text('keep'); self.assertEqual(a.main(['css',str(T/'tokens.json'),str(p)]),1); self.assertEqual(p.read_text(),'keep')
     def test_skill(self): self.assertEqual(a.main(['skill',str(ROOT/'skills/real-architect/SKILL.md')]),0)
+
+class TestFoundation(unittest.TestCase):
+    CLI = ROOT/'skills/real-architect/scripts/architect.py'
+    def cli(self,*args):
+        import subprocess
+        return subprocess.run([sys.executable,str(self.CLI),*map(str,args)],capture_output=True,text=True)
+    def test_init_persian_project_and_exits(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'project'
+            name='ایده "نقل" \\ مسیر\n{{LANG}}'
+            self.assertEqual(self.cli('init',p,'--name',name,'--lang','fa','--mode','audit').returncode,0)
+            project=json.loads((p/'project.json').read_text(encoding='utf-8'))
+            self.assertEqual((project['name'], project['mode'],project['direction']),(name,'audit','rtl'))
+            self.assertEqual(a.load(p/'02-brand/brand-dna.json')['name'],name)
+            self.assertEqual(len(list((p/'05-assets/icons').glob('*.svg'))),8)
+            self.assertEqual(self.cli('doctor',p).returncode,0)
+            self.assertEqual(self.cli('doctor',p,'--strict').returncode,1)
+            before=(p/'project.json').read_bytes()
+            self.assertEqual(self.cli('init',p,'--name','Do not write').returncode,1)
+            self.assertEqual((p/'project.json').read_bytes(),before)
+    def test_init_accepts_existing_empty_directory(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)
+            self.assertEqual(self.cli('init',p,'--lang','en').returncode,0)
+            self.assertEqual(a.load(p/'project.json')['direction'],'ltr')
+    def test_doctor_example_and_empty(self):
+        self.assertEqual(self.cli('doctor',self.CLI.parent.parent/'examples/sabz-market','--strict').returncode,0)
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(self.cli('doctor',d).returncode,1)
+    def test_foundation_light_dark_contrast_and_beta4_json(self):
+        t=T.parent/'foundation'
+        for mode in ('light','dark'):
+            res=self.cli('contrast',t/f'tokens.{mode}.json',t/'contrast-pairs.json','--json')
+            self.assertEqual(res.returncode,0,res.stderr)
+            data=json.loads(res.stdout)
+            self.assertEqual(data['schema_version'],1)
+            self.assertTrue(data['passed'])
+            self.assertEqual(len(data['pairs']),5)

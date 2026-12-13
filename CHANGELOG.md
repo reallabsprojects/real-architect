@@ -1,5 +1,12 @@
 # Changelog
 
+## RealArchitect 0.2.0 — Foundation (pre-release)
+
+- Scaffold a new project with `init`: workload modes, RTL/LTR defaults, neutral brief, Brand DNA, state matrix, and light/dark tokens.
+- Check missing required files and unfilled placeholders with `doctor --strict`. This checks file completeness, not product or release readiness.
+- Add eight starter icons with an icon manifest, Persian RTL guidance and a fictional Sabz Market reference project.
+- Retain Beta 4 JSON contrast output, CSS quoting and numeric validation, as well as the existing Fieldnote walkthrough.
+
 ## RealArchitect 0.1.0-beta.4
 - Add versioned contrast JSON for CI and automated handoff checks.
 - Quote concrete font families in generated CSS and preserve generic fallbacks.

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "product": "Sabz Market",
+  "audience": [
+    "Busy households in a mid-sized city who order groceries on weekday evenings",
+    "Neighbourhood grocers who want orders without a phone call"
+  ],
+  "job": "When I run out of fresh produce on a weekday evening, I need to order from a nearby grocer and know when it arrives, so I can cook without another trip.",
+  "evidence": [
+    "Fictional example project: no user research was performed"
+  ],
+  "assumptions": [
+    "Grocers can confirm stock within 10 minutes (unverified)",
+    "Cash on delivery is expected (unverified)"
+  ],
+  "non_goals": [
+    "Loyalty points",
+    "AI recommendations in the MVP"
+  ],
+  "capabilities": [
+    {
+      "capability": "Browse nearby store catalog",
+      "user_job": "find what is available",
+      "frequency_severity": "daily / high",
+      "effort": "M",
+      "dependency": "store onboarding",
+      "risk": "stale stock",
+      "phase": 1,
+      "acceptance_test": "Catalog loads offline from cache"
+    },
+    {
+      "capability": "Cart and checkout (card or cash)",
+      "user_job": "place the order",
+      "frequency_severity": "daily / high",
+      "effort": "M",
+      "dependency": "payment provider",
+      "risk": "declined payments",
+      "phase": 1,
+      "acceptance_test": "Declined payment shows recovery path"
+    },
+    {
+      "capability": "Order tracking",
+      "user_job": "know the arrival time",
+      "frequency_severity": "daily / medium",
+      "effort": "S",
+      "dependency": "courier status",
+      "risk": "delays",
+      "phase": 1,
+      "acceptance_test": "Delay updates ETA without reload"
+    }
+  ],
+  "risks": [
+    "Payment provider availability",
+    "Grocer adoption",
+    "Accuracy of stock data"
+  ],
+  "metrics": [
+    {
+      "metric": "Checkout completion rate",
+      "baseline": "not measured yet",
+      "target": "set after first pilot"
+    }
+  ]
+}

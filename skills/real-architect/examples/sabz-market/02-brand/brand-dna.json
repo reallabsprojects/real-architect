@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "name": "Sabz Market",
+  "version": "0.1.0",
+  "status": "candidate",
+  "locked": {
+    "symbol": "leaf formed by one continuous basket-handle curve",
+    "primary": "#1F7A4D",
+    "background": "#FBFAF6",
+    "typeface_fa": "Vazirmatn"
+  },
+  "personality": [
+    "fresh",
+    "neighbourly",
+    "dependable"
+  ],
+  "promise": "Fresh groceries from your own neighbourhood, on time.",
+  "tone": {
+    "do": "Speak like a friendly neighbour: short sentences, correct نیم‌فاصله, clear next step",
+    "avoid": "Urgency tricks and exaggerated discounts"
+  },
+  "decision_log": [
+    {
+      "date": "2026-12-11",
+      "decision": "Fictional example created to demonstrate RealArchitect outputs",
+      "approved": true
+    }
+  ]
+}
