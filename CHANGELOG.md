@@ -1,5 +1,10 @@
 # Changelog
 
+## RealArchitect 0.3.1 — Brand Book (pre-release)
+- Localize the Persian export title, decision-table headings and states, and footer. Keep version numerals LTR in RTL layout.
+- Display a decision as approved only if its JSON `approved` value is boolean `true`; text values such as `"false"` remain pending.
+- فارسی: عنوان، وضعیت تصمیم و توضیح پایانی در خروجی برندبوک فارسی تکمیل شد. تأیید تصمیم فقط با مقدار بولی واقعی ثبت می‌شود.
+
 ## RealArchitect 0.3.0 — Systems (pre-release)
 - Add offline HTML brand-book generation and default Persian RTL wording.
 - Check directional CSS/HTML patterns and validate the icon-to-file manifest.
