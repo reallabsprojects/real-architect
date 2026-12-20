@@ -1,5 +1,9 @@
 # Changelog
 
+## RealArchitect 0.3.2 — Readable Swatches (pre-release)
+- Choose the higher-contrast black or white label for each opaque swatch using its displayed 8-bit sRGB color. Mid-tone swatches no longer show low-contrast labels. This check covers the swatch labels, not the entire exported page.
+- فارسی: برچسب نمونه‌رنگ‌های مات با توجه به رنگ واقعی نمایش‌داده‌شده، خودکار سیاه یا سفید می‌شود تا خواناتر باشد.
+
 ## RealArchitect 0.3.1 — Brand Book (pre-release)
 - Localize the Persian export title, decision-table headings and states, and footer. Keep version numerals LTR in RTL layout.
 - Display a decision as approved only if its JSON `approved` value is boolean `true`; text values such as `"false"` remain pending.

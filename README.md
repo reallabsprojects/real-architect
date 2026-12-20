@@ -7,11 +7,11 @@
 
 **From idea to identity. From identity to experience.** An open-source Agent Skill by Real Labs for product strategy, brand design, UX, visual systems, developer handoff and release planning.
 
-> **RealArchitect Systems** (`v0.3.0`) — Graphite Nexus baseline on this branch. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
+> **RealArchitect Readable Swatches** (`v0.3.2`) — Graphite Nexus prerelease source. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
 
-[![Version](https://img.shields.io/badge/Version-Systems_0.3.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0)
+[![Version](https://img.shields.io/badge/Source-0.3.2_preview-4F82FF)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 

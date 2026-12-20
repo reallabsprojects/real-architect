@@ -63,8 +63,12 @@ def brandbook(d, toks, lang):
     sw = []
     for k, (typ, v) in sorted(toks.items()):
         if typ == 'color' and v.get('alpha', 1) == 1:
-            fg = '#111111' if luminance(v) > 0.4 else '#ffffff'
-            sw.append(f'<div class="sw" style="background:{hexof(v)};color:{fg}"><strong>{e(k)}</strong><bdi>{hexof(v)}</bdi></div>')
+            bg = hexof(v)
+            # Contrast must use the same 8-bit RGB shown by the browser.
+            rgb = [c / 255 for c in bytes.fromhex(bg[1:])]
+            level = luminance({'components': rgb}) + .05
+            fg = '#000000' if level / .05 >= 1.05 / level else '#ffffff'
+            sw.append(f'<div class="sw" style="background:{bg};color:{fg}"><strong>{e(k)}</strong><bdi>{bg}</bdi></div>')
     body.append(f'<section><h2>{label("Color")}</h2><div class="grid">' + ''.join(sw) + '</div></section>')
     fonts = [k for k, (typ, _) in sorted(toks.items()) if typ == 'fontFamily']
     body.append(f'<section><h2>{label("Typography")}</h2>' + ''.join(f'<div class="card" style="font-family:var(--{k.replace(".", "-")});margin-block-end:8px"><code>{e(k)}</code><p>Aa Bb Cc 123 - نمونه متن فارسی با اعداد ۱۲۳۴۵۶</p></div>' for k in fonts) + '</section>')
