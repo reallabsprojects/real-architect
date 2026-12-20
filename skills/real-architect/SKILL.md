@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works with text-capable agents; Python 3.10+ and local file access are optional for validation and generation. Browsing and design integrations are optional.
 metadata:
   author: Real Labs
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 # RealArchitect
 Turn a product idea into a coherent, inspectable set of product and design decisions. This is a workflow skill, not an autonomous design service.
