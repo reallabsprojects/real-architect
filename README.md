@@ -1,5 +1,15 @@
 # RealArchitect Systems · Product & Brand Architect
 
+## From a brief to a real output
+
+**Idea:** an offline-first bilingual task board. **Output:** the released v0.3.3 CLI scaffold, candidate Brand DNA, generated English/Persian HTML brand books and five passing contrast-pair checks.
+
+[Read the complete reproducible example →](docs/examples/mini-brief/README.md) · [Generated English HTML](docs/examples/mini-brief/outputs/brandbook.en.html) · [خروجی فارسی](docs/examples/mini-brief/outputs/brandbook.fa.html)
+
+<a href="docs/examples/mini-brief/README.md"><img src="docs/examples/mini-brief/outputs/brandbook.en.png" width="600" alt="Actual CLI-generated Example Taskboard brand book excerpt: candidate identity, tone and color swatches"></a>
+
+*Actual HTML export from a fictional brief, not an app screenshot or an approved design.*
+
 ## Learn RealArchitect
 [English illustrated learning path](docs/tutorial/README.md) · [راهنمای فارسی](docs/tutorial/README.fa.md)
 
@@ -9,7 +19,7 @@
 
 > **RealArchitect Systems** (`v0.3.3` preview) — includes the published v0.3.2 swatch and localization fixes, plus CSS-rendered contrast validation. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
-[فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
+[فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md) · [Repository layout](docs/REPOSITORY_LAYOUT.md)
 
 [![Source candidate](https://img.shields.io/badge/Source-0.3.3_preview-4F82FF)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)

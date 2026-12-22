@@ -1,5 +1,7 @@
 # Publish RealArchitect — step by step
 
+> **Historical Beta 1 guide.** The tag and commands below document the original publication process, not the next release. For current packaging, use the [repository map](REPOSITORY_LAYOUT.md), [release checklist](https://github.com/reallabsprojects/reallabsprojects/blob/main/RELEASE_CHECKLIST.md) and the existing [versioned releases](https://github.com/reallabsprojects/real-architect/releases). Never reuse an existing tag.
+
 [فارسی](PUBLISH.fa.md) · [Home](../README.md)
 
 This is the first public-beta candidate (`v0.1.0-beta.1`). Confirm designer attribution, rights, owner and repository visibility before publishing. No repository has been created.

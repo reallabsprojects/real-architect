@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Taskboard · تختهٔ کار نمونه · راهنمای هویت برند</title>
+<style>
+:root {
+  --color-card: #ffffff;
+  --color-focus: #1d4ed8;
+  --color-muted: #4b5565;
+  --color-on-primary: #ffffff;
+  --color-primary: #2f5bea;
+  --color-surface: #fafafa;
+  --color-text: #14171f;
+  --font-body: "Vazirmatn", system-ui, sans-serif;
+  --font-heading: "Vazirmatn", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --radius-card: 8px;
+  --radius-pill: 999px;
+  --space-base: 8px;
+  --space-section: 32px;
+  --space-stack: 16px;
+}
+
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(16px,4vw,48px);max-inline-size:960px;background:var(--color-surface,#fff);color:var(--color-text,#111);font-family:var(--font-body,system-ui,sans-serif);line-height:1.8}
+h1,h2{line-height:1.3} section{margin-block:2.5rem}
+.badge{display:inline-block;padding:.1em .8em;border:1px solid currentColor;border-radius:999px;font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.sw{border-radius:8px;padding:14px;min-block-size:110px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid rgba(128,128,128,.4)}
+.card{background:var(--color-card,transparent);border:1px solid rgba(128,128,128,.4);border-radius:8px;padding:14px}
+table{border-collapse:collapse;inline-size:100%} th,td{padding:8px;border-block-end:1px solid rgba(128,128,128,.4);text-align:start}
+bdi,code{unicode-bidi:isolate} .muted{color:var(--color-muted,inherit)}
+</style></head>
+<body>
+<header><h1>Example Taskboard · تختهٔ کار نمونه</h1><p class="muted">Less friction in picking your next task. / انتخاب قدم بعدی با اصطکاک کمتر.</p><span class="badge"><bdi>پیشنهادی</bdi> · <bdi dir="ltr">v0.0.1</bdi></span></header>
+<section><h2>شخصیت برند</h2><ul><li>Clear / روشن</li><li>Calm / آرام</li><li>Practical / کاربردی</li></ul></section>
+<section><h2>لحن و بیان</h2><div class="grid"><div class="card"><strong>do</strong><p>Use direct, plain instructions. / دستورهای روشن و ساده.</p></div><div class="card"><strong>avoid</strong><p>Avoid productivity guarantees. / بدون تضمین بهره‌وری.</p></div></div></section>
+<section><h2>تصمیم‌های تثبیت‌شده</h2><table><tr><th scope="row">symbol</th><td><bdi>Proposed: two simple cards / دو کارت ساده پیشنهادی</bdi></td></tr><tr><th scope="row">primary</th><td><bdi>Candidate blue token; see tokens.light.json</bdi></td></tr><tr><th scope="row">background</th><td><bdi>Candidate light surface; see tokens.light.json</bdi></td></tr></table></section>
+<section><h2>رنگ</h2><div class="grid"><div class="sw" style="background:#ffffff;color:#000000"><strong>color.card</strong><bdi>#ffffff</bdi></div><div class="sw" style="background:#1d4ed8;color:#ffffff"><strong>color.focus</strong><bdi>#1d4ed8</bdi></div><div class="sw" style="background:#4b5565;color:#ffffff"><strong>color.muted</strong><bdi>#4b5565</bdi></div><div class="sw" style="background:#ffffff;color:#000000"><strong>color.on-primary</strong><bdi>#ffffff</bdi></div><div class="sw" style="background:#2f5bea;color:#ffffff"><strong>color.primary</strong><bdi>#2f5bea</bdi></div><div class="sw" style="background:#fafafa;color:#000000"><strong>color.surface</strong><bdi>#fafafa</bdi></div><div class="sw" style="background:#14171f;color:#ffffff"><strong>color.text</strong><bdi>#14171f</bdi></div></div></section>
+<section><h2>تایپوگرافی</h2><div class="card" style="font-family:var(--font-body);margin-block-end:8px"><code>font.body</code><p>Aa Bb Cc 123 - نمونه متن فارسی با اعداد ۱۲۳۴۵۶</p></div><div class="card" style="font-family:var(--font-heading);margin-block-end:8px"><code>font.heading</code><p>Aa Bb Cc 123 - نمونه متن فارسی با اعداد ۱۲۳۴۵۶</p></div><div class="card" style="font-family:var(--font-mono);margin-block-end:8px"><code>font.mono</code><p>Aa Bb Cc 123 - نمونه متن فارسی با اعداد ۱۲۳۴۵۶</p></div></section>
+<section><h2>فاصله و شکل</h2><table><tr><th scope="row">radius.card</th><td>8px</td></tr><tr><th scope="row">radius.pill</th><td>999px</td></tr><tr><th scope="row">space.base</th><td>8px</td></tr><tr><th scope="row">space.section</th><td>32px</td></tr><tr><th scope="row">space.stack</th><td>16px</td></tr></table></section>
+<section><h2>ثبت تصمیم‌ها</h2><table><tr><th scope="col">تاریخ</th><th scope="col">تصمیم</th><th scope="col">وضعیت</th></tr><tr><td>2026-12-22</td><td>Use the included light token starter. / قالب رنگ روشن پیشنهادی</td><td>در انتظار تأیید</td></tr></table></section>
+<footer class="muted"><hr><p>ساخته‌شده با ریل آرکیتکت. فقط موارد تأییدشده نهایی‌اند و موارد پیشنهادی نهایی نیستند. این سند ادعای حقوقی، ثبت علامت تجاری یا اثربخشی ندارد.</p></footer>
+</body></html>

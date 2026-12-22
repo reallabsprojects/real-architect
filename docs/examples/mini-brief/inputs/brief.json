@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "product": "Example Taskboard — تختهٔ کار نمونه",
+  "audience": [
+    "Independent makers / سازندگان مستقل"
+  ],
+  "job": "When I have a small project, I need a local task list to decide the next action. / وقتی پروژهٔ کوچکی دارم، برای انتخاب قدم بعدی به فهرست محلی نیاز دارم.",
+  "evidence": [],
+  "assumptions": [
+    "Synthetic teaching scenario only; no user research conducted. / سناریوی آموزشی فرضی، بدون تحقیق کاربر.",
+    "Persian and English layouts are a design target."
+  ],
+  "non_goals": [
+    "Cloud sync",
+    "Team billing"
+  ],
+  "capabilities": [
+    {
+      "capability": "Local task list",
+      "user_job": "Find and update the next action",
+      "frequency_severity": "Hypothetical daily",
+      "effort": "S",
+      "dependency": "Local storage",
+      "risk": "Data loss",
+      "phase": 1,
+      "acceptance_test": "Create a task, reopen the app, and verify persistence (proposed, not executed)."
+    }
+  ],
+  "risks": [
+    "Persistence and keyboard navigation require prototype tests."
+  ],
+  "metrics": [
+    {
+      "metric": "Task creation success",
+      "baseline": "not measured yet",
+      "target": "Proposed usability test; no performance claim."
+    }
+  ]
+}

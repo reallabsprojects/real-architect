@@ -1,5 +1,7 @@
 # انتشار قدم‌به‌قدم RealArchitect در GitHub
 
+> **راهنمای تاریخی Beta 1:** تگ و فرمان‌های زیر مراحل انتشار اولیه را ثبت می‌کنند، نه انتشار بعدی. برای انتشار فعلی از [ساختار مخزن](REPOSITORY_LAYOUT.md)، [چک‌لیست انتشار](https://github.com/reallabsprojects/reallabsprojects/blob/main/RELEASE_CHECKLIST.md) و [ریلیزهای نسخه‌بندی‌شده](https://github.com/reallabsprojects/real-architect/releases) استفاده کنید. تگ موجود را دوباره نسازید.
+
 [English](PUBLISH.md) · [صفحه اصلی](../README.fa.md)
 
 این بسته برای اولین انتشار عمومی نسخه آزمایشی `v0.1.0-beta.1` آماده شده است. هیچ مخزنی ایجاد نشده است. ابتدا نام طراح و حقوق برند را تأیید کنید.

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "Example Taskboard · تختهٔ کار نمونه",
+  "version": "0.0.1",
+  "status": "candidate",
+  "locked": {
+    "symbol": "Proposed: two simple cards / دو کارت ساده پیشنهادی",
+    "primary": "Candidate blue token; see tokens.light.json",
+    "background": "Candidate light surface; see tokens.light.json"
+  },
+  "personality": [
+    "Clear / روشن",
+    "Calm / آرام",
+    "Practical / کاربردی"
+  ],
+  "promise": "Less friction in picking your next task. / انتخاب قدم بعدی با اصطکاک کمتر.",
+  "tone": {
+    "do": "Use direct, plain instructions. / دستورهای روشن و ساده.",
+    "avoid": "Avoid productivity guarantees. / بدون تضمین بهره‌وری."
+  },
+  "decision_log": [
+    {
+      "date": "2026-12-22",
+      "decision": "Use the included light token starter. / قالب رنگ روشن پیشنهادی",
+      "approved": false
+    }
+  ]
+}

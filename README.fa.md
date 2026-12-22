@@ -2,6 +2,16 @@
 
 فرمان‌های جدید: `init` برای ساخت اسکلت پروژه فارسی یا انگلیسی و `doctor` برای شناسایی فایل‌های ضروریِ ناقص. قالب‌های روشن/تیره و نمونهٔ خیالی «سبز مارکت» داخل بسته هستند.
 
+## از یک ایده تا خروجی واقعی
+
+**ایده:** تختهٔ کار آفلاین و دوزبانه برای سازندهٔ مستقل. **خروجی:** اسکلت واقعی پروژه با ابزار نسخهٔ ۰٫۳٫۳، Brand DNA پیشنهادی، برندبوک HTML فارسی و انگلیسی و پنج آزمون موفق جفت‌رنگ.
+
+[نمونهٔ کامل و قابل بازتولید](docs/examples/mini-brief/README.md) · [برندبوک فارسی](docs/examples/mini-brief/outputs/brandbook.fa.html) · [English HTML](docs/examples/mini-brief/outputs/brandbook.en.html)
+
+<a href="docs/examples/mini-brief/README.md"><img src="docs/examples/mini-brief/outputs/brandbook.fa.png" width="600" alt="بخشی از خروجی HTML واقعی ابزار، نمونهٔ فرضی و هویت پیشنهادی"></a>
+
+*تصویر خروجی واقعی یک سناریوی آموزشی فرضی است، نه تصویر اپ یا هویت تأییدشدهٔ مشتری.*
+
 ## آموزش تصویری RealArchitect
 [مسیر آموزشی فارسی](docs/tutorial/README.fa.md) · [English guide](docs/tutorial/README.md)
 
