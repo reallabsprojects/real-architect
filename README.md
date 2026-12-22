@@ -11,17 +11,15 @@
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
 
-[![Version](https://img.shields.io/badge/Version-Systems_0.3.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0)
+[![Main baseline](https://img.shields.io/badge/Main_baseline-Systems_0.3.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 
+[![Download latest preview](https://img.shields.io/badge/Download-Preview_0.3.2-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2)
 
-[![Download](https://img.shields.io/badge/Download-Brand_Book_0.3.1-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.1)
-
-Latest downloadable preview: **v0.3.1 · Brand Book**. The tagged source passed 25 Linux checks; activation on other hosts was not verified. [Previous v0.3.0 Systems preview](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0) remains available.
+Latest downloadable preview: **[v0.3.2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2)**. See release notes for changes and test scope; activation on other hosts remains unverified. [v0.3.1 Brand Book](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.1) and [v0.3.0 Systems](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0) remain available.
 
 [English](README.md) | [فارسی](README.fa.md)
-
 
 ## What you get
 One portable skill with eight focused reference modules, Brand DNA / decision logging, token templates, a Python CLI for a restricted token/SVG subset, contrast checks, an offline interactive demo, and evaluation cases. The skill instructs an AI agent; it is not a standalone AI model, hosted SaaS, or automatic Figma plugin.
@@ -52,7 +50,6 @@ Sources: [Agent Skills](https://agentskills.io/specification), [DTCG](https://ww
 RealArchitect is a Real Labs project. See [CREDITS.md](CREDITS.md) for attribution and trademark notes.
 
 [Step-by-step publishing guide](docs/PUBLISH.md) · [فارسی](docs/PUBLISH.fa.md)
-
 
 ![Real Labs parent brand](brand/real-labs-34b-07.png)
 
