@@ -64,3 +64,5 @@ RealArchitect is a Real Labs project. See [CREDITS.md](CREDITS.md) for attributi
 ![Real Labs parent brand](brand/real-labs-34b-07.png)
 
 Designed by Amir Mirbagheri · A Real Labs project. Systems adds HTML brand books, RTL pattern checks and icon-manifest validation.
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)

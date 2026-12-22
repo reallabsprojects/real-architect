@@ -33,3 +33,5 @@
 ![Real Labs parent brand](brand/real-labs-34b-07.png)
 
 طراحی امیر میرباقری · پروژه‌ای از ریل لبز. نسخهٔ Systems ابزارهای برندبوک HTML، بررسی راست‌چین و کنترل فهرست آیکون‌ها را اضافه می‌کند.
+
+[Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
