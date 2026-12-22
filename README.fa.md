@@ -5,7 +5,7 @@
 ## آموزش تصویری RealArchitect
 [مسیر آموزشی فارسی](docs/tutorial/README.fa.md) · [English guide](docs/tutorial/README.md)
 
-اسکیل متن‌باز معماری محصول و برند، از Real Labs. آخرین بستهٔ آزمایشی عمومی: [نسخهٔ ۰٫۳٫۲](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2). سورس این شاخه نامزد نسخهٔ ۰٫۳٫۳ است؛ اصلاح‌های نسخهٔ ۰٫۳٫۲ و اعتبارسنجی کنتراست مطابق رنگ خروجی CSS را دارد. این اسکیل راهنمای اجرایی برای دستیار هوش مصنوعی است، نه مدل مستقل. [نسخهٔ ۰٫۳٫۱ Brand Book](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.1) و [نسخهٔ ۰٫۳٫۰ Systems](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0) نیز در دسترس هستند.
+اسکیل متن‌باز معماری محصول و برند، از Real Labs. آخرین بستهٔ آزمایشی عمومی: [نسخهٔ ۰٫۳٫۳](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.3). سورس این شاخه پیش‌انتشار نسخهٔ ۰٫۳٫۳ است؛ اصلاح‌های نسخهٔ ۰٫۳٫۲ و اعتبارسنجی کنتراست مطابق رنگ خروجی CSS را دارد. این اسکیل راهنمای اجرایی برای دستیار هوش مصنوعی است، نه مدل مستقل. [نسخهٔ ۰٫۳٫۱ Brand Book](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.1) و [نسخهٔ ۰٫۳٫۰ Systems](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0) نیز در دسترس هستند.
 
 از ایده تا هویت، از هویت تا تجربه: تحلیل محصول، هویت برند، تجربه کاربری، سیستم طراحی، آیکون، توکن، پروتوتایپ و تحویل فنی. تصمیمات تأییدشده در Brand DNA حفظ می‌شوند و تغییرات باید ثبت شوند.
 

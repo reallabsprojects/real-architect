@@ -1,4 +1,4 @@
-# QA — RealArchitect 0.3.3 (private candidate)
+# QA — RealArchitect 0.3.3 (pre-release candidate)
 
 This candidate incorporates the released v0.3.2 and v0.3.1 fixes while retaining current main documentation and website. The v0.3.2 public tag and package are unchanged.
 

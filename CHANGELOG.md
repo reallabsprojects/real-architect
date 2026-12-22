@@ -1,10 +1,10 @@
 # Changelog
 
-## RealArchitect 0.3.3 — Rendered Contrast (unpublished candidate)
+## RealArchitect 0.3.3 — Rendered Contrast (pre-release)
 - Integrate the released v0.3.1/v0.3.2 code and regression tests into a candidate based on the current main. Preserve newer documentation and public links.
 - Validate opaque contrast using the actual 8-bit colors emitted by the CSS export; never report a raw token ratio as a pass when its rendered pair fails.
 - Flag case-insensitive CSS RTL properties and skip symlinked files while recursively linting.
-- فارسی: سنجش کنتراست با رنگ واقعی CSS و بررسی ویژگی‌های راست‌چین مستقل از بزرگی حروف. این نسخه هنوز منتشر نشده است.
+- فارسی: سنجش کنتراست با رنگ واقعی CSS و بررسی ویژگی‌های راست‌چین مستقل از بزرگی حروف. این نسخه پیش‌انتشار است.
 
 ## RealArchitect 0.3.2 — Readable Swatches (pre-release)
 - Choose the higher-contrast black or white label for each opaque swatch using its displayed 8-bit sRGB color. Mid-tone swatches no longer show low-contrast labels. This check covers the swatch labels, not the entire exported page.
