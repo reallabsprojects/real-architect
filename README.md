@@ -7,11 +7,11 @@
 
 **From idea to identity. From identity to experience.** An open-source Agent Skill by Real Labs for product strategy, brand design, UX, visual systems, developer handoff and release planning.
 
-> **RealArchitect Systems** (`v0.3.0`) — Graphite Nexus baseline on this branch. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
+> **RealArchitect Systems** (`v0.3.3` candidate) — includes the published v0.3.2 swatch and localization fixes, plus CSS-rendered contrast validation. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md)
 
-[![Main baseline](https://img.shields.io/badge/Main_baseline-Systems_0.3.0-4F82FF)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0)
+[![Source candidate](https://img.shields.io/badge/Source-0.3.3_candidate-4F82FF)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 
@@ -22,7 +22,7 @@ Latest downloadable preview: **[v0.3.2](https://github.com/reallabsprojects/real
 [English](README.md) | [فارسی](README.fa.md)
 
 ## What you get
-One portable skill with eight focused reference modules, Brand DNA / decision logging, token templates, a Python CLI for a restricted token/SVG subset, contrast checks, an offline interactive demo, and evaluation cases. The skill instructs an AI agent; it is not a standalone AI model, hosted SaaS, or automatic Figma plugin.
+One portable skill with eleven focused reference modules, Brand DNA / decision logging, token templates, a Python CLI for a restricted token/SVG subset, contrast checks, an offline interactive demo, and evaluation cases. The skill instructs an AI agent; it is not a standalone AI model, hosted SaaS, or automatic Figma plugin.
 
 ## Quick start
 Copy `skills/real-architect/` into a supported agent's skill directory (see installation guide). In a text-only assistant, supply SKILL.md and relevant references manually. Try: “Design a bilingual offline-first task manager, define MVP, brand DNA and RTL states; create a prototype and report tests.”

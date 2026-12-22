@@ -59,6 +59,14 @@ def luminance(v):
     require(v.get('alpha',1)==1,'contrast requires opaque colors')
     return sum(w*(x/12.92 if x<=.04045 else ((x+.055)/1.055)**2.4) for x,w in zip(v['components'],(.2126,.7152,.0722)))
 
+def rgb8(v):
+    # The CSS export serializes sRGB components as integer 0..255 channels.
+    return tuple(round(x * 255) for x in v['components'])
+
+def displayed_luminance(v):
+    require(v.get('alpha',1)==1,'contrast requires opaque colors')
+    return luminance({'components': [x / 255 for x in rgb8(v)]})
+
 def contrast(t,pairs):
     require(isinstance(pairs,list) and pairs,'contrast pairs required'); result=[]
     for i,p in enumerate(pairs,1):
@@ -68,7 +76,7 @@ def contrast(t,pairs):
         require(isinstance(a,str) and isinstance(b,str) and bool(a) and bool(b),f'{prefix}: foreground and background must be token names')
         require(type(m) in (int,float) and 1<=m<=21,f'{prefix}: minimum must be a number from 1 to 21')
         require(a in t and b in t and t[a][0]==t[b][0]=='color',f'{prefix}: {a!r} and {b!r} must reference color tokens')
-        x,y=sorted((luminance(t[a][1]),luminance(t[b][1]))); ratio=(y+.05)/(x+.05)
+        x,y=sorted((displayed_luminance(t[a][1]),displayed_luminance(t[b][1]))); ratio=(y+.05)/(x+.05)
         result.append((a,b,ratio,m,ratio>=m))
     return result
 
@@ -82,7 +90,7 @@ def css(t):
     for k,(typ,v) in sorted(t.items()):
         name=k.replace('.','-'); require(name not in names,f'CSS name collision {name}'); names.add(name)
         if typ=='color':
-            r,g,b=[round(x*255) for x in v['components']]; a=v.get('alpha',1); val=f'rgba({r}, {g}, {b}, {a})' if a!=1 else f'#{r:02x}{g:02x}{b:02x}'
+            r,g,b=rgb8(v); a=v.get('alpha',1); val=f'rgba({r}, {g}, {b}, {a})' if a!=1 else f'#{r:02x}{g:02x}{b:02x}'
         elif typ=='dimension': val=f"{v['value']}{v['unit']}"
         elif typ=='fontFamily':
             families=[v] if isinstance(v,str) else v

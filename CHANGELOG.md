@@ -1,5 +1,20 @@
 # Changelog
 
+## RealArchitect 0.3.3 — Rendered Contrast (unpublished candidate)
+- Integrate the released v0.3.1/v0.3.2 code and regression tests into a candidate based on the current main. Preserve newer documentation and public links.
+- Validate opaque contrast using the actual 8-bit colors emitted by the CSS export; never report a raw token ratio as a pass when its rendered pair fails.
+- Flag case-insensitive CSS RTL properties and skip symlinked files while recursively linting.
+- فارسی: سنجش کنتراست با رنگ واقعی CSS و بررسی ویژگی‌های راست‌چین مستقل از بزرگی حروف. این نسخه هنوز منتشر نشده است.
+
+## RealArchitect 0.3.2 — Readable Swatches (pre-release)
+- Choose the higher-contrast black or white label for each opaque swatch using its displayed 8-bit sRGB color. Mid-tone swatches no longer show low-contrast labels. This check covers the swatch labels, not the entire exported page.
+- فارسی: برچسب نمونه‌رنگ‌های مات با توجه به رنگ واقعی نمایش‌داده‌شده، خودکار سیاه یا سفید می‌شود تا خواناتر باشد.
+
+## RealArchitect 0.3.1 — Brand Book (pre-release)
+- Localize the Persian export title, decision-table headings and states, and footer. Keep version numerals LTR in RTL layout.
+- Display a decision as approved only if its JSON `approved` value is boolean `true`; text values such as `"false"` remain pending.
+- فارسی: عنوان، وضعیت تصمیم و توضیح پایانی در خروجی برندبوک فارسی تکمیل شد. تأیید تصمیم فقط با مقدار بولی واقعی ثبت می‌شود.
+
 ## RealArchitect 0.3.0 — Systems (pre-release)
 - Add offline HTML brand-book generation and default Persian RTL wording.
 - Check directional CSS/HTML patterns and validate the icon-to-file manifest.
