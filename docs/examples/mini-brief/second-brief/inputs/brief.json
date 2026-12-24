@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "product": "Example Seed Journal — دفتر بذر نمونه",
+  "audience": [
+    "Home gardeners / باغبانان خانگی"
+  ],
+  "job": "When I sow seeds, I want to record the planting date locally. / وقتی بذر می‌کارم، می‌خواهم تاریخ کاشت را محلی ثبت کنم.",
+  "evidence": [],
+  "assumptions": [
+    "Fictional teaching scenario; no user research. / سناریوی آموزشی ساختگی، بدون تحقیق کاربر."
+  ],
+  "non_goals": [
+    "Plant identification",
+    "Yield prediction",
+    "Cloud sync"
+  ],
+  "capabilities": [
+    {
+      "capability": "Local sowing log",
+      "user_job": "Record and retrieve a planting date",
+      "frequency_severity": "Hypothetical weekly",
+      "effort": "S",
+      "dependency": "Local storage",
+      "risk": "Data loss",
+      "phase": 1,
+      "acceptance_test": "Record a fictional entry and reopen it (proposed, not executed)."
+    }
+  ],
+  "risks": [
+    "Date handling and persistence require prototype testing."
+  ],
+  "metrics": [
+    {
+      "metric": "Entry retrieval success",
+      "baseline": "Not measured",
+      "target": "Proposed usability test; no performance claim."
+    }
+  ]
+}

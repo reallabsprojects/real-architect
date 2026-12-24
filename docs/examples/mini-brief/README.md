@@ -31,3 +31,7 @@ python skills/real-architect/scripts/architect.py contrast docs/examples/mini-br
 ```
 
 The filled brief and Brand DNA are deliberate sample inputs, not autonomous design inferences by the CLI. This workflow was executed against tag v0.3.3, with successful token and DNA checks and 5/5 contrast checks; generated English and Persian HTML opened successfully. Agent-host activation, real user validation, all layout sizes and WCAG conformance were not tested.
+
+## 4. Second fictional brief / نمونهٔ فرضی دوم
+
+[Example Seed Journal / دفتر بذر نمونه](second-brief/README.md) uses the same light starter with new synthetic content. Reproduce both languages, compare the direction markup and check one contrast pair. This example is documentation, not a new design or release.

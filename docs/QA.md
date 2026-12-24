@@ -1,3 +1,9 @@
+# QA — RealArchitect 0.3.4-rc.1 (pre-release)
+
+- New second synthetic teaching brief: exact EN/FA HTML regeneration, localized pending status, static RTL check and seven identical swatches. One opaque text/surface contrast pair: 17.16548:1, required 4.5:1.
+- Offline regression suite contains 31 tests. No change to CLI behavior, no host activation or production accessibility certification.
+- Prior v0.3.3 QA below is historical.
+
 # QA — RealArchitect 0.3.3 (pre-release candidate)
 
 This candidate incorporates the released v0.3.2 and v0.3.1 fixes while retaining current main documentation and website. The v0.3.2 public tag and package are unchanged.

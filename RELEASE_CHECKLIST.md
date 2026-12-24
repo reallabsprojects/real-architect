@@ -1,6 +1,12 @@
 # Release checklist · RealArchitect
 # چک‌لیست انتشار
 
+## v0.3.4-rc.1 candidate — 2026-12-24
+- Scope: documentation, second fictional seed journal demo, 2 offline regression tests; CLI unchanged. MIT code/doc terms unchanged, trademarks excluded. No new external artwork or fonts.
+- Source archive: code, text docs, existing test fixtures and generated HTML only; excludes brand artwork, images, legacy release binaries and font files.
+- Required release verification: native release assets and SHA-256, main/tag identity, CI, host activation still separately gated. Historical v0.3.3 audit below remains pinned.
+- پیش‌انتشار آموزشی؛ آزمون روی میزبان واقعی و تأیید کامل دسترس‌پذیری انجام نشده‌اند.
+
 [Real Labs master checklist](https://github.com/reallabsprojects/reallabsprojects/blob/main/RELEASE_CHECKLIST.md) · [Current public release](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.3) · [Website](https://reallabsprojects.github.io/real-architect/)
 
 **Audit date / تاریخ بررسی:** 2026-12-22. **Tag:** `v0.3.3`. **Main evidence snapshot:** [`95497c9`](https://github.com/reallabsprojects/real-architect/tree/95497c96b1197a1d72ed2a0763145b3b225c1b69).

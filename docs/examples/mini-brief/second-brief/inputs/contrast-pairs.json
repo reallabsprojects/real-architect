@@ -1,0 +1,7 @@
+[
+  {
+    "foreground": "color.text",
+    "background": "color.surface",
+    "minimum": 4.5
+  }
+]

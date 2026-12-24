@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "Example Seed Journal · دفتر بذر نمونه",
+  "version": "0.0.1",
+  "status": "candidate",
+  "locked": {
+    "symbol": "Proposed: simple seed outline / طرح پیشنهادی بذر ساده",
+    "primary": "Starter color.primary; not approved",
+    "background": "Starter color.surface; not approved"
+  },
+  "personality": [
+    "Patient / صبور",
+    "Quiet / آرام",
+    "Practical / کاربردی"
+  ],
+  "promise": "Keep a simple record of planting dates. / تاریخ کاشت را ساده ثبت کن.",
+  "tone": {
+    "do": "Use clear dates and short labels. / تاریخ روشن و برچسب کوتاه.",
+    "avoid": "No yield or success guarantees. / بدون تضمین محصول‌دهی."
+  },
+  "decision_log": [
+    {
+      "date": "2026-12-24",
+      "decision": "Reuse the teaching palette pending review. / پالت آموزشی در انتظار بازبینی.",
+      "approved": false
+    }
+  ]
+}

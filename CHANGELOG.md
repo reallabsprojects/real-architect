@@ -1,5 +1,11 @@
 # Changelog
 
+## RealArchitect 0.3.4-rc.1 — Second Bilingual Brief (pre-release)
+- Add fictional Seed Journal brief, candidate Brand DNA, reproducible English/Persian HTML exports and one contrast-pair report.
+- Add two explicit offline regression tests for export equality, direction, localized pending states, swatches and contrast. CLI behavior is unchanged.
+- Synchronize prerelease labels and download pointers; retain all prior tags and release assets.
+- فارسی: نمونهٔ آموزشی «دفتر بذر»، خروجی دوزبانه و گزارش کنتراست، دو آزمون بازتولید؛ بدون تغییر رفتار ابزار. پیش‌انتشار.
+
 ## RealArchitect 0.3.3 — Rendered Contrast (pre-release)
 - Integrate the released v0.3.1/v0.3.2 code and regression tests into a candidate based on the current main. Preserve newer documentation and public links.
 - Validate opaque contrast using the actual 8-bit colors emitted by the CSS export; never report a raw token ratio as a pass when its rendered pair fails.
