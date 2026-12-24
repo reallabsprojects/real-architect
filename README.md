@@ -19,17 +19,17 @@
 
 **From idea to identity. From identity to experience.** An open-source Agent Skill by Real Labs for product strategy, brand design, UX, visual systems, developer handoff and release planning.
 
-> **RealArchitect Systems** (`v0.3.4-rc.1` preview) — adds a second reproducible bilingual teaching brief, with generated HTML, contrast JSON and regression tests; the CLI behavior is unchanged. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
+> **RealArchitect Systems** (`v0.3.4-rc.2` preview) — adds a second reproducible bilingual teaching brief, with generated HTML, contrast JSON and regression tests; the CLI behavior is unchanged. Local validation is available; cross-agent behavior, trademark clearance and production readiness are not certified.
 
 [فارسی](README.fa.md) · [Install](docs/INSTALL.md) · [Examples](examples/fieldnote/README.md) · [QA](docs/QA.md) · [Roadmap](docs/ROADMAP.md) · [Repository layout](docs/REPOSITORY_LAYOUT.md)
 
-[![Source candidate](https://img.shields.io/badge/Source-0.3.4--rc.1_preview-4F82FF)](CHANGELOG.md)
+[![Source candidate](https://img.shields.io/badge/Source-0.3.4--rc.2_preview-4F82FF)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Validate](https://github.com/reallabsprojects/real-architect/actions/workflows/validate.yml/badge.svg)](https://github.com/reallabsprojects/real-architect/actions)
 
-[![Download latest preview](https://img.shields.io/badge/Download-Preview_0.3.4--rc.1-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.1)
+[![Download latest preview](https://img.shields.io/badge/Download-Preview_0.3.4--rc.2-4F82FF?style=for-the-badge)](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.2)
 
-Latest downloadable preview: **[v0.3.4-rc.1](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.1)**. [v0.3.3 Rendered Contrast](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.3) and [v0.3.2 Readable Swatches](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2) remain available. See release notes for changes and test scope; activation on other hosts remains unverified. [v0.3.1 Brand Book](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.1) and [v0.3.0 Systems](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0) remain available.
+Latest downloadable preview: **[v0.3.4-rc.2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.2)**. [v0.3.3 Rendered Contrast](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.3) and [v0.3.2 Readable Swatches](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2) remain available. See release notes for changes and test scope; activation on other hosts remains unverified. [v0.3.1 Brand Book](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.1) and [v0.3.0 Systems](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.0) remain available.
 
 [English](README.md) | [فارسی](README.fa.md)
 

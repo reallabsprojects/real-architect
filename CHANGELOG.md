@@ -1,5 +1,9 @@
 # Changelog
 
+## RealArchitect 0.3.4-rc.2 — Cross-version regression check (pre-release)
+- Compare floating-point contrast ratios with eight-decimal tolerance while checking all other fields exactly. Python 3.10 and 3.12 can differ by one final floating-point digit; the CLI, fixture and pass threshold are unchanged.
+- فارسی: اصلاح دقت عددی آزمون بازتولید بین پایتون ۳٫۱۰ و ۳٫۱۲، بدون تغییر ابزار یا آستانهٔ کنتراست. نسخهٔ RC1 دست‌نخورده است.
+
 ## RealArchitect 0.3.4-rc.1 — Second Bilingual Brief (pre-release)
 - Add fictional Seed Journal brief, candidate Brand DNA, reproducible English/Persian HTML exports and one contrast-pair report.
 - Add two explicit offline regression tests for export equality, direction, localized pending states, swatches and contrast. CLI behavior is unchanged.

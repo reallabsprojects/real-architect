@@ -1,3 +1,8 @@
+# QA — RealArchitect 0.3.4-rc.2 (pre-release candidate)
+
+- RC1 reproduction on CPython 3.10.22: 30/31 passed. Actual contrast ratio 17.165480752434394 vs fixture 17.16548075243439; difference ~3.6e−15. The 4.5 minimum and PASS status never changed. No CLI behavior change.
+- RC2 keeps exact structural metadata comparison and numerical ratio tolerance to 8 decimal places. Local tree: 31/31 PASS on CPython 3.10.22 and 3.12.16; extracted code/docs package also passed 31/31 under both versions. Host activation and production accessibility are not certified.
+
 # QA — RealArchitect 0.3.4-rc.1 (pre-release)
 
 - New second synthetic teaching brief: exact EN/FA HTML regeneration, localized pending status, static RTL check and seven identical swatches. One opaque text/surface contrast pair: 17.16548:1, required 4.5:1.

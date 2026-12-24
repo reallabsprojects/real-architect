@@ -49,9 +49,14 @@ class TestSecondBriefExample(unittest.TestCase):
     def test_documented_contrast_pair(self):
         result = json.loads(self.cli("contrast", TOKENS, EXAMPLE / "inputs/contrast-pairs.json", "--json"))
         expected = json.loads((EXAMPLE / "outputs/contrast.json").read_text(encoding="utf-8"))
-        self.assertEqual(result, expected)
         self.assertTrue(result["passed"])
         self.assertEqual(len(result["pairs"]), 1)
+        # Python 3.12 changed float summation precision. Compare metadata
+        # exactly, but allow insignificant numerical differences in ratios.
+        expected_ratio = expected["pairs"][0]["ratio"]
+        self.assertAlmostEqual(result["pairs"][0]["ratio"], expected_ratio, places=8)
+        normalized = {**result, "pairs": [{**result["pairs"][0], "ratio": expected_ratio}]}
+        self.assertEqual(normalized, expected)
         pair = result["pairs"][0]
         self.assertEqual((pair["foreground"], pair["background"], pair["minimum"]),
                          ("color.text", "color.surface", 4.5))

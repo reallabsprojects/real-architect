@@ -1,6 +1,13 @@
 # Release checklist · RealArchitect
 # چک‌لیست انتشار
 
+## v0.3.4-rc.2 candidate — 2026-12-24
+- RC1 public CI failed on Python 3.10 because a contrast test required exact floating-point equality; 3.12 passed. Fix only test comparison precision, retain exact metadata and threshold validation. No runtime change.
+- [x] RC2 repository tests: 31/31 on CPython 3.10.22, 31/31 on 3.12.16.
+- [x] RC2 extracted source tests: 31/31 on CPython 3.10.22 and 3.12.16.
+- [ ] Verify new immutable tag, native packages and checksum, CI, public website and downloads after release. Host activation remains unverified.
+- [x] Preserve RC1 and prior releases, MIT code/docs scope, exclude protected media, brand artwork and font files from new native packages.
+
 ## v0.3.4-rc.1 candidate — 2026-12-24
 - Scope: documentation, second fictional seed journal demo, 2 offline regression tests; CLI unchanged. MIT code/doc terms unchanged, trademarks excluded. No new external artwork or fonts.
 - Source archive: code, text docs, existing test fixtures and generated HTML only; excludes brand artwork, images, legacy release binaries and font files.
