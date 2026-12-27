@@ -13,7 +13,13 @@ def load(p):
         for k,v in xs:
             require(k not in d, f'duplicate key: {k}'); d[k]=v
         return d
-    return json.loads(Path(p).read_text(encoding='utf-8'), object_pairs_hook=pairs, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
+    def finite_float(value):
+        result = float(value)
+        require(math.isfinite(result), 'nonfinite JSON number')
+        return result
+    return json.loads(Path(p).read_text(encoding='utf-8'), object_pairs_hook=pairs,
+                      parse_float=finite_float,
+                      parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
 
 def number(x):
     if type(x) not in (int,float): return False
@@ -25,8 +31,18 @@ def tokens(doc):
     def walk(node, path, inherited=None):
         require(isinstance(node,dict),f'{path}: expected object')
         typ=node.get('$type',inherited)
+        if '$type' in node:
+            require(isinstance(typ, str) and typ in ('color','dimension','fontFamily','number'),
+                    f'{path}: unsupported token type {typ}')
+        if '$description' in node:
+            require(isinstance(node['$description'], str), f'{path}: description must be string')
+        if '$extensions' in node:
+            require(isinstance(node['$extensions'], dict), f'{path}: extensions must be object')
         if '$value' in node:
             require(path and not any(not k.startswith('$') for k in node),f'{path}: mixed group/token')
+            for k in node:
+                require(k in ('$type','$value','$description','$extensions'),
+                        f'{path}: unsupported token metadata {k}')
             flat[path]=(typ,node['$value']); return
         for k,v in node.items():
             if k.startswith('$'):
@@ -115,16 +131,32 @@ def svg(path):
             if k=='stroke': require(v=='currentColor','stroke override')
             if k=='fill': require(v=='none','fill override')
             if k=='stroke-width': require(v=='2','stroke width override')
+            if k=='stroke-linecap': require(v=='round','stroke linecap override')
+            if k=='stroke-linejoin': require(v=='round','stroke linejoin override')
     return True
 
 def dna(d):
-    require(isinstance(d,dict) and d.get('schema_version')==1,'unsupported DNA schema')
+    require(isinstance(d,dict) and type(d.get('schema_version')) is int and d['schema_version']==1,'unsupported DNA schema')
     for k in ('name','version','status','promise'): require(isinstance(d.get(k),str) and d[k].strip(),f'missing {k}')
     require(isinstance(d.get('locked'),dict) and isinstance(d.get('tone'),dict) and isinstance(d.get('personality'),list) and isinstance(d.get('decision_log'),list),'invalid DNA structure')
     return d
 
+def json_equal(a,b):
+    # JSON booleans and numbers are distinct even though Python True == 1.
+    # Preserve JSON number semantics: 1 and 1.0 are equivalent.
+    if type(a) in (int,float) and type(b) in (int,float):
+        return a == b
+    if type(a) is not type(b):
+        return False
+    if isinstance(a,dict):
+        return a.keys() == b.keys() and all(json_equal(v,b[k]) for k,v in a.items())
+    if isinstance(a,list):
+        return len(a) == len(b) and all(json_equal(x,y) for x,y in zip(a,b))
+    return a == b
+
 def compare(old,new):
-    dna(old); dna(new); return [k for k in old['locked'] if k not in new['locked'] or old['locked'][k]!=new['locked'][k]]
+    dna(old); dna(new)
+    return [k for k,v in old['locked'].items() if k not in new['locked'] or not json_equal(v,new['locked'][k])]
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__); sub=p.add_subparsers(dest='command',required=True)
