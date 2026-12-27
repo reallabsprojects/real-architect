@@ -1,4 +1,11 @@
 # Release checklist · RealArchitect
+
+## Current main and release scope - 2026-12-27
+
+v0.3.4-rc.2 source prerelease. Main documentation/CI commit [ea0d5c5fc06d3f35a6019efd40587b892d3f1868](https://github.com/reallabsprojects/real-architect/commit/ea0d5c5fc06d3f35a6019efd40587b892d3f1868); not a new release. 31 offline Linux tests passed locally on this exact commit. GitHub Validate run 52123126123 completed successfully for Python 3.10 and 3.12. [Validate](https://github.com/reallabsprojects/real-architect/actions/runs/52123126123).
+
+[95-control Real Labs release evidence register](docs/RELEASE_STANDARD_V2.md) and [support/recovery](docs/SUPPORT.md). Historical checklist below is preserved; references labelled current in older dated records refer to those historical snapshots. Keep unfinished P0 gates open.
+
 # چک‌لیست انتشار
 
 ## v0.3.4-rc.2 candidate — 2026-12-24
