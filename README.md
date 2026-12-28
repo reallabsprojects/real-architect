@@ -68,3 +68,13 @@ RealArchitect is a Real Labs project. See [CREDITS.md](CREDITS.md) for attributi
 Designed by Amir Mirbagheri · A Real Labs project. Systems adds HTML brand books, RTL pattern checks and icon-manifest validation.
 
 [Release readiness checklist / چک‌لیست انتشار و وضعیت آزمون‌ها](RELEASE_CHECKLIST.md)
+
+## Start exploring in about 60 seconds
+
+Open examples/fieldnote/index.html locally; with Python prepared, try the documented doctor on a new disposable example.
+
+This is a short orientation, not an installation-time promise. Prepare documented prerequisites before running local examples. See the [release readiness checklist](RELEASE_CHECKLIST.md) for known limits and exact version evidence.
+
+[Roadmap and feedback priorities](docs/ROADMAP.md) · [راهنمای فارسی](README.fa.md)
+
+**Feedback:** Share anonymized brief or a contrast/RTL mismatch. [Issues](https://github.com/reallabsprojects/real-architect/issues). Use SECURITY for vulnerability reports; no private data.

@@ -11,3 +11,7 @@ These are suggestions, not assigned issues or a claim that a bug already exists:
 - Verify one installation guide on a supported agent host and document its exact version and limitations without using private project data.
 
 Use the [bug report template](.github/ISSUE_TEMPLATE/bug_report.md) or [feature request template](.github/ISSUE_TEMPLATE/feature_request.md); start by checking existing issues. The [repository map](docs/REPOSITORY_LAYOUT.md) documents paths that must not be moved casually.
+
+## Reproducible feedback
+
+Before opening a report, search existing issues and identify the exact release, operating system or host, expected behavior and actual result. Prefer a disposable example and synthetic or otherwise authorized data. Remove secrets, personal paths and identifying details. Preserve the project's license and notices; public availability alone does not grant rights to third-party materials or proprietary source. Check the [release-readiness checklist](RELEASE_CHECKLIST.md) and follow [security reporting instructions](SECURITY.md) for vulnerabilities.
