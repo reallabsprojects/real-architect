@@ -1,5 +1,9 @@
 # RealArchitect Systems · Product & Brand Architect
 
+[Project website](https://reallabsprojects.github.io/real-architect/) · [RC2 prerelease](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.2) · [Skill ZIP](https://github.com/reallabsprojects/real-architect/releases/download/v0.3.4-rc.2/RealArchitect-0.3.4-rc.2-Skill.zip) · [Source ZIP](https://github.com/reallabsprojects/real-architect/releases/download/v0.3.4-rc.2/RealArchitect-0.3.4-rc.2-Source.zip) · [SHA-256](https://github.com/reallabsprojects/real-architect/releases/download/v0.3.4-rc.2/RealArchitect-0.3.4-rc.2-SHA256SUMS.txt)
+
+Verify the selected archive before use. Local CLI validation does not certify native host activation.
+
 ## From a brief to a real output
 
 **Idea:** an offline-first bilingual task board. **Output:** the released v0.3.3 CLI scaffold, candidate Brand DNA, generated English/Persian HTML brand books and five passing contrast-pair checks.

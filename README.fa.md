@@ -1,5 +1,9 @@
 # ریِل آرکیتکت | RealArchitect Systems
 
+[وب‌سایت پروژه](https://reallabsprojects.github.io/real-architect/) · [پیش‌انتشار RC2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.2) · [بستهٔ اسکیل](https://github.com/reallabsprojects/real-architect/releases/download/v0.3.4-rc.2/RealArchitect-0.3.4-rc.2-Skill.zip) · [بستهٔ سورس](https://github.com/reallabsprojects/real-architect/releases/download/v0.3.4-rc.2/RealArchitect-0.3.4-rc.2-Source.zip) · [چک‌سام SHA-256](https://github.com/reallabsprojects/real-architect/releases/download/v0.3.4-rc.2/RealArchitect-0.3.4-rc.2-SHA256SUMS.txt)
+
+قبل از استفاده، هش بستهٔ انتخابی را بررسی کنید. آزمون CLI محلی به‌معنی تأیید فعال‌سازی در میزبان نیست.
+
 فرمان‌های جدید: `init` برای ساخت اسکلت پروژه فارسی یا انگلیسی و `doctor` برای شناسایی فایل‌های ضروریِ ناقص. قالب‌های روشن/تیره و نمونهٔ خیالی «سبز مارکت» داخل بسته هستند.
 
 ## از یک ایده تا خروجی واقعی
